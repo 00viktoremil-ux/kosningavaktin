@@ -3,25 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kosningavaktin — Reykjavík 16. maí 2026</title>
-<meta name="description" content="Hlutlaus upplýsingavefur um sveitarstjórnarkosningarnar 16. maí 2026. Framboðin, stefnumálin, kannanir, fjármál sveitarfélaga — á einum stað, byggt á opnum heimildum.">
+<title>Kosningavaktin, Reykjavík 2026, lokið</title>
+<meta name="description" content="Hlutlaust safn um sveitarstjórnarkosningarnar 16. maí 2026. Framboð, stefnumál, kannanir og fjármál sveitarfélaga, byggt á opnum heimildum. Kosningunum er lokið.">
 <meta name="author" content="Viktor Emil Sigtryggsson">
 <meta name="theme-color" content="#1A1814">
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Kosningavaktin — sveitarstjórnarkosningar 16. maí 2026">
-<meta property="og:description" content="Framboð · stefnumál · kannanir · fjármál — á einum stað, byggt á opnum heimildum.">
+<meta property="og:title" content="Kosningavaktin, sveitarstjórnarkosningar 2026, lokið">
+<meta property="og:description" content="Hlutlaust safn um kosningarnar 16. maí 2026. Framboð, stefnumál, kannanir og fjármál, byggt á opnum heimildum.">
 <meta property="og:url" content="https://kosningavaktin.app/">
 <meta property="og:image" content="https://kosningavaktin.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Kosningavaktin — sveitarstjórnarkosningar 16. maí 2026">
+<meta property="og:image:alt" content="Kosningavaktin, sveitarstjórnarkosningar 2026, lokið">
 <meta property="og:locale" content="is_IS">
 <meta property="og:site_name" content="Kosningavaktin">
 <!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Kosningavaktin — sveitarstjórnarkosningar 16. maí 2026">
-<meta name="twitter:description" content="Framboð · stefnumál · kannanir · fjármál — á einum stað, byggt á opnum heimildum.">
+<meta name="twitter:title" content="Kosningavaktin, sveitarstjórnarkosningar 2026, lokið">
+<meta name="twitter:description" content="Hlutlaust safn um kosningarnar 16. maí 2026. Framboð, stefnumál, kannanir og fjármál, byggt á opnum heimildum.">
 <meta name="twitter:image" content="https://kosningavaktin.app/og-image.png">
 <!-- Favicon (X26 merki) -->
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -45,8 +45,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);}
 header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;height:52px;position:sticky;top:0;z-index:200;}
 .logo{font-family:'Playfair Display',serif;font-size:17px;}.logo span{color:var(--gold);}
 .live{font-size:11px;color:var(--ink3);display:flex;align-items:center;gap:5px;}
-.dot{width:6px;height:6px;border-radius:50%;background:#4CAF50;animation:pulse 2s infinite;}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--gold);}
 .topnav{background:rgba(26,24,20,.97);border-bottom:0.5px solid rgba(255,255,255,.08);display:flex;gap:2px;padding:0 1.5rem;position:sticky;top:52px;z-index:190;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
 .topnav::-webkit-scrollbar{display:none;}
 .tnav{font-size:13px;min-height:44px;padding:10px 16px;border:none;background:none;cursor:pointer;color:var(--ink3);border-bottom:2px solid transparent;font-family:'DM Sans',sans-serif;white-space:nowrap;transition:color .15s;display:flex;align-items:center;gap:6px;}
@@ -207,6 +206,26 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
 .countdown-num{font-family:'Playfair Display',serif;font-size:64px;font-weight:700;color:var(--gold);line-height:1;margin-bottom:4px;letter-spacing:-0.02em;}
 .countdown-label{font-size:12px;color:#C9C4BC;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px;}
 .countdown-date{font-size:12px;color:var(--white);font-weight:500;padding-top:10px;border-top:0.5px solid rgba(255,255,255,.12);}
+.forsida-archive{min-width:240px;max-width:280px;}
+.archive-kicker{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#C9C4BC;margin-bottom:8px;}
+.archive-title{font-family:'Playfair Display',serif;font-size:28px;line-height:1.15;color:var(--gold);font-weight:500;}
+.archive-meta{font-size:12px;color:var(--white);font-weight:500;margin-top:10px;padding-top:10px;border-top:0.5px solid rgba(255,255,255,.12);line-height:1.45;}
+.forsida-results{background:var(--white);border:0.5px solid var(--bdr);border-radius:12px;padding:1.25rem 1.35rem;margin-bottom:12px;}
+.urslit-meta{font-size:12px;color:var(--ink2);line-height:1.55;margin:.35rem 0 .9rem;}
+.urslit-seats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 .9rem;}
+.urslit-seat{display:flex;align-items:center;gap:6px;border-radius:99px;padding:3px 8px 3px 3px;font-size:12px;font-weight:500;}
+.urslit-row{display:grid;grid-template-columns:28px minmax(0,1.3fr) minmax(64px,.9fr) 52px 78px 32px;gap:8px;align-items:center;padding:6px 0;border-bottom:0.5px solid var(--bdr);font-size:12px;}
+.urslit-row:last-child{border-bottom:none;}
+.urslit-letter{font-weight:600;text-align:center;}
+.urslit-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink);}
+.urslit-bar{height:6px;background:var(--bg);border-radius:99px;overflow:hidden;}
+.urslit-bar > span{display:block;height:100%;border-radius:99px;}
+.urslit-pct,.urslit-votes,.urslit-seats-n{text-align:right;font-variant-numeric:tabular-nums;}
+.urslit-votes{color:var(--ink3);font-size:11px;}
+.urslit-source{font-size:11px;color:var(--ink3);line-height:1.55;margin-top:.85rem;}
+.urslit-source a{color:var(--gold);text-decoration:none;}
+.urslit-source a:hover{text-decoration:underline;}
+.urslit-placeholder{font-size:13px;color:var(--ink2);line-height:1.6;background:#FFF8E1;border:0.5px solid #E8C178;border-radius:8px;padding:.85rem 1rem;}
 .forsida-stats-row{max-width:1100px;margin:-1.5rem auto 0;padding:0 1.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;position:relative;z-index:5;}
 .forsida-stat{background:var(--white);border:0.5px solid var(--bdr);border-radius:10px;padding:1rem 1.25rem;box-shadow:0 2px 8px rgba(0,0,0,.04);}
 .forsida-stat-btn{cursor:pointer;text-align:left;font:inherit;color:inherit;transition:border-color .15s,transform .1s,box-shadow .15s;}
@@ -247,9 +266,17 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
 @media(max-width:860px){
   .forsida-hero-inner{grid-template-columns:1fr;text-align:center;}
   .forsida-countdown{margin:0 auto;}
+  .archive-title{font-size:24px;}
   .forsida-h1{font-size:32px;}
   .forsida-stats-row{grid-template-columns:repeat(2,1fr);margin-top:-1rem;}
   .forsida-split{grid-template-columns:1fr;}
+  .urslit-row{grid-template-columns:22px minmax(0,1fr) auto auto;grid-template-areas:"letter name pct seats" "letter name votes seats";row-gap:1px;column-gap:8px;align-items:center;}
+  .urslit-letter{grid-area:letter;}
+  .urslit-name{grid-area:name;}
+  .urslit-pct{grid-area:pct;}
+  .urslit-votes{grid-area:votes;font-size:10px;}
+  .urslit-seats-n{grid-area:seats;align-self:center;}
+  .urslit-bar{display:none;}
 }
 .stjorn-card{background:var(--white);border:0.5px solid var(--bdr);border-radius:12px;margin-bottom:12px;overflow:hidden;}
 .stjorn-header{padding:1rem 1.25rem;border-bottom:0.5px solid var(--bdr);display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
@@ -386,12 +413,11 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
   <div class="logo" onclick="goPage('forsida')" style="cursor:pointer;display:flex;align-items:center;gap:10px" title="Forsíða"><img src="/logo-192.png" alt="X26 merki" style="width:32px;height:32px;display:block;flex-shrink:0"><span style="white-space:nowrap">Kosninga<span>vaktin</span></span></div>
   <div style="display:flex;align-items:center;gap:10px">
     <button class="hdr-search" onclick="openSearch()" title="Leita í öllu (⌘K)"><span class="hdr-search-label">Leita í öllu</span><span class="hdr-search-kbd">⌘K</span></button>
-    <button id="api-status-chip" onclick="promptApiKey()" title="Stilla Anthropic API-lykil" style="font-size:10px;padding:3px 8px;border-radius:99px;border:none;cursor:pointer;font-family:inherit;font-weight:500;background:#FFF8E1;color:#854F0B">AI óvirkt</button>
     <div class="muni-picker" id="muni-picker" style="position:relative;">
       <button id="muni-picker-btn" onclick="toggleMuniPicker()" class="live" style="cursor:pointer;border:0.5px solid var(--bdr);background:#fff;display:flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;font-family:inherit;font-size:11px;color:var(--ink2);">
         <div class="dot"></div>
         <span id="muni-picker-label">Reykjavík</span>
-        <span class="muni-picker-date" style="font-size:10px;color:var(--ink3);white-space:nowrap;">· 16. maí 2026</span>
+        <span class="muni-picker-date" id="muni-picker-status" style="font-size:10px;color:var(--ink3);white-space:nowrap;">· kosningar 2026, lokið</span>
         <span style="font-size:9px;color:var(--ink3);margin-left:2px;">▾</span>
       </button>
       <div id="muni-picker-menu" style="display:none;position:absolute;right:0;top:calc(100% + 4px);background:#fff;border:0.5px solid var(--bdr);border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.08);min-width:180px;z-index:100;overflow:hidden;"></div>
@@ -420,18 +446,18 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
       <div class="forsida-intro">
         <div class="forsida-eyebrow">Kosningavaktin · Hlutlaus upplýsingavefur</div>
         <h1 class="forsida-h1" id="forsida-title">Borgarstjórnarkosningar<br>Reykjavíkur <em>2026</em></h1>
-        <p class="forsida-subtitle" id="forsida-subtitle">Allt um framboðin, stefnumálin, kannanirnar og fjármál borgarinnar — á einum stað, byggt á opnum gögnum.</p>
+        <p class="forsida-subtitle" id="forsida-subtitle">Safn um framboðin, stefnumálin, kannanirnar og fjármál borgarinnar. Kosningarnar fóru fram 16. maí 2026.</p>
         <div class="forsida-badges">
           <span class="forsida-badge">Hlutlaus efnistök</span>
-          <span class="forsida-badge">Uppfært daglega</span>
+          <span class="forsida-badge">Safn</span>
           <span class="forsida-badge" id="forsida-badge-framb">11 framboð</span>
           <span class="forsida-badge">Óháð framboðum</span>
         </div>
       </div>
-      <div class="forsida-countdown">
-        <div class="countdown-num" id="countdown-days">—</div>
-        <div class="countdown-label">dagar til kjördags</div>
-        <div class="countdown-date">laugardagur 16. maí 2026</div>
+      <div class="forsida-countdown forsida-archive" id="forsida-archive">
+        <div class="archive-kicker">16. maí 2026</div>
+        <div class="archive-title">Kosningar 2026, lokið</div>
+        <div class="archive-meta" id="archive-meta">Kjörsókn 65,4% í Reykjavík</div>
       </div>
     </div>
   </div>
@@ -460,11 +486,12 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
   </div>
 
   <div class="forsida-body">
+    <div id="forsida-results" class="forsida-results"></div>
     <div class="forsida-split">
       <div class="forsida-card">
         <div class="card-header">
           <div>
-            <div class="card-eyebrow">Nýjasta könnun</div>
+            <div class="card-eyebrow">Könnun fyrir kjördag</div>
             <div class="card-title" id="forsida-poll-title">—</div>
           </div>
           <button class="card-link" onclick="goPage('kannanir')">Allar kannanir →</button>
@@ -475,7 +502,7 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
         <div class="card-header">
           <div>
             <div class="card-eyebrow">Fréttavaktin</div>
-            <div class="card-title">Nýjustu fréttir um kosningarnar</div>
+            <div class="card-title">Fréttir um kosningarnar</div>
           </div>
           <button class="card-link" onclick="goPage('frettir')">Allar fréttir →</button>
         </div>
@@ -527,8 +554,8 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
     </div>
 
     <div class="forsida-footer">
-      <p id="footer-intro">Kosningavaktin er hlutlaus, óháður upplýsingavefur um sveitarstjórnarkosningarnar laugardaginn 16. maí 2026.</p>
-      <p>Höfundur: <strong>Viktor Emil Sigtryggsson</strong>, viðskiptafræðingur. Vefurinn er unninn með aðstoð gervigreindar og er í stöðugri þróun.</p>
+      <p id="footer-intro">Kosningavaktin er hlutlaus, óháður upplýsingavefur um borgarstjórnarkosningar Reykjavíkur sem fóru fram 16. maí 2026. Vefurinn er nú safn.</p>
+      <p>Höfundur: <strong>Viktor Emil Sigtryggsson</strong>, viðskiptafræðingur. Vefurinn er unninn með aðstoð gervigreindar.</p>
       <p><strong>Fyrirvari:</strong> Þrátt fyrir að vefurinn sé byggður á opnum heimildum og bestu fáanlegu gögnum geta einstaka upplýsingar verið rangar, úreltar eða misvísandi. Ábendingar um villur og leiðréttingar eru vel þegnar — <a href="mailto:abending@kosningavaktin.app" style="color:var(--gold);text-decoration:none">abending@kosningavaktin.app</a>.</p>
       <p id="footer-heimildir">Heimildir: reykjavik.is · Hagstofa Íslands · Gallup · Maskína · Baldur Héðinsson (Vísir) · RÚV · Vísir · Mbl · DV · Heimildin</p>
       <p id="footer-independence">Vefurinn er ekki tengdur neinu framboði eða flokki.</p>
@@ -575,7 +602,7 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
 <div id="page-frettir" class="page">
   <div class="news-page">
     <h2>Fréttavakt</h2>
-    <p class="sub">Fréttir úr íslenskum miðlum — RÚV, Vísi, Mbl, DV, Heimildinni og Viljanum — sóttar beint úr RSS. Uppfærast sjálfkrafa á 10 mínútna fresti.</p>
+    <p class="sub">Fréttir úr íslenskum miðlum, RÚV, Vísi, Mbl, DV, Heimildinni og Viljanum, sóttar úr RSS. Síunin er sú sama og fyrir kosningar.</p>
     <div class="news-filters" id="news-filters"></div>
     <div id="news-list"><div class="lmsg">Smelltu á flokk til að sækja fréttir.</div></div>
     <button id="loadMoreNews" style="display:none" onclick="loadMoreNews()">Sækja fleiri fréttir ↓</button>
@@ -586,7 +613,7 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
 <div id="page-kannanir" class="page">
   <div class="polls-page" style="max-width:960px;">
     <h2 id="polls-page-title">Kosningakannanir — Reykjavík 2026</h2>
-    <p class="sub" id="polls-page-sub">Staðfestar kannanir frá september 2025 til apríl 2026 (heimild: Wikipedia · kosningaspa.is · Gallup · Maskína). Sæti reiknuð með D'Hondt-aðferð. Smelltu á „Uppfæra með AI" til að sækja nýrri kannanir sjálfvirkt.</p>
+    <p class="sub" id="polls-page-sub">Kannanir fyrir kjördag, frá september 2025 til maí 2026 (heimild: Wikipedia, kosningaspa.is, Gallup, Maskína). Sæti reiknuð með D'Hondt-aðferð. Úrslit kosninganna eru á forsíðu.</p>
 
     <!-- BALDVIN MODEL / LATEST POLL -->
     <div class="card" id="polls-model-card" style="margin-bottom:12px;">
@@ -594,11 +621,10 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
         <div>
           <div id="polls-card-title" style="font-family:'Playfair Display',serif;font-size:17px;margin-bottom:3px;">Baldur Héðinsson-módel · Apríl 2026</div>
           <div id="polls-card-sub" style="font-size:12px;color:var(--ink2)">Gallup (40% vægi) + Maskína (60% vægi) · sæti reiknuð með D'Hondt · 23 sæti í borgarstjórn</div>
-          <button onclick="aiRefreshPolls()" id="poll-refresh-btn" style="margin-top:8px;font-size:11px;padding:5px 12px;border-radius:8px;border:0.5px solid var(--bdr);background:var(--white);cursor:pointer;color:var(--gold);font-family:inherit">🔄 Uppfæra með AI (vefleit)</button>
           <span id="poll-refresh-status" style="font-size:10px;color:var(--ink3);margin-left:8px"></span>
         </div>
         <div id="polls-method-box" style="font-size:11px;color:var(--ink3);background:var(--bg);padding:6px 10px;border-radius:8px;line-height:1.6;max-width:260px;">
-          Aðferð: Vegið meðaltal tveggja nýjustu kannana (Gallup 40%, Maskína 60%). Sæti reiknuð með D'Hondt-aðferð á 23 sæta borgarstjórn. Uppfærist sjálfvirkt þegar nýjar kannanir eru sóttar með AI.
+          Aðferð: Vegið meðaltal tveggja kannana fyrir kjördag (Gallup 40%, Maskína 60%). Sæti reiknuð með D'Hondt-aðferð á 23 sæta borgarstjórn. Þetta eru kannanir, ekki úrslit.
         </div>
       </div>
       <div id="baldvin-bars"></div>
@@ -636,20 +662,12 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
     <!-- 2022 ÚRSLIT -->
     <div class="card" id="polls-urslit2022-card" style="margin-bottom:12px;">
       <div style="font-family:'Playfair Display',serif;font-size:16px;margin-bottom:.3rem;">Úrslit sveitarstjórnarkosninganna 2022</div>
-      <div style="font-size:12px;color:var(--ink2);margin-bottom:.75rem;" id="polls-urslit2022-sub">Síðasta kosningaúrslit sem samanburðarviðmið.</div>
+      <div style="font-size:12px;color:var(--ink2);margin-bottom:.75rem;" id="polls-urslit2022-sub">Úrslit 2022, til samanburðar við kosningarnar 2026.</div>
       <div id="polls-urslit2022"></div>
     </div>
 
     <!-- INDIVIDUAL POLLS -->
     <div id="poll-cards"></div>
-
-    <div class="ai-section" style="margin-top:12px;">
-      <div class="ai-section-header">
-        <h3>Nýjustu kannanir af netinu</h3>
-        <button class="ai-btn" onclick="loadPollsAI()">Uppfæra með Claude AI ↗</button>
-      </div>
-      <div id="poll-ai-results"><div class="lmsg" style="color:var(--ink3)">Smelltu til að sækja og greina nýjustu kannanirnar.</div></div>
-    </div>
   </div>
 </div>
 
@@ -657,7 +675,7 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
 <div id="page-borgar" class="page">
   <div class="coalition-page">
     <h2>Borgarstjórnarmyndir</h2>
-    <p class="sub">Mögulegar borgarstjórnir eftir 16. maí. 12 fulltrúar þurfa til meirihluta af 23. Sætatölur byggjast á nýjustu könnunum.</p>
+    <p class="sub">Reiknivél úr könnunum fyrir kjördag 16. maí 2026. 12 fulltrúa þurfti til meirihluta af 23. Sætatölurnar hér eru ekki kosningaúrslit. Úrslitin eru á forsíðu.</p>
     <div class="coa-grid" id="coa-grid"></div>
     <div class="builder">
       <h3>Reiknivellan — settu þína borgarstjórn saman</h3>
@@ -665,13 +683,6 @@ header{background:var(--ink);color:var(--white);padding:0 1.5rem;display:flex;al
       <div class="party-toggles" id="ptogs"></div>
       <div class="builder-bar" id="builder-bar"></div>
       <div class="builder-stats" id="builder-stats"></div>
-    </div>
-    <div class="ai-section">
-      <div class="ai-section-header">
-        <h3>AI greining á samstarfsmöguleikum</h3>
-        <button class="ai-btn" onclick="loadCoalitionAI()">Greina með Claude AI ↗</button>
-      </div>
-      <div id="coalition-ai"><div class="lmsg" style="color:var(--ink3)">Smelltu til að fá greiningu á líklegum samstarfsmyndum.</div></div>
     </div>
   </div>
 </div>
@@ -1117,7 +1128,7 @@ function showD(id){
   const bio=bioFor(c);
   const bioBlock=bio?`<div style="padding:10px 14px;background:var(--bg);border-left:3px solid ${p.color};border-radius:0 8px 8px 0;font-size:13px;line-height:1.65;color:var(--ink);margin:12px 0 4px">${bio}</div>`:'';
   const socials=renderSocials(c);
-  document.getElementById('dpanel').innerHTML=`<div class="detail"><div class="dh">${dav}<div style="flex:1">${c.num===1?'<div class="oddv">Oddviti</div>':''}<div class="dn">${c.name}</div><div class="dm" style="color:${p.color}">${p.id}-listi ${p.name} · Nr. ${c.num}</div><div class="db">${c.title}</div>${socials}</div><button onclick="document.getElementById('dpanel').innerHTML='';selCand=null;render();" style="background:none;border:none;cursor:pointer;font-size:18px;color:var(--ink3)">✕</button></div>${bioBlock}<div class="dtabs"><button class="dtab active" onclick="showDT('news',this,${id})">Fréttir</button><button class="dtab" onclick="showDT('ai',this,${id})">Greining</button></div><div id="dc-${id}"><div class="lmsg">Sæki fréttir um ${c.name}…</div></div></div>`;
+  document.getElementById('dpanel').innerHTML=`<div class="detail"><div class="dh">${dav}<div style="flex:1">${c.num===1?'<div class="oddv">Oddviti</div>':''}<div class="dn">${c.name}</div><div class="dm" style="color:${p.color}">${p.id}-listi ${p.name} · Nr. ${c.num}</div><div class="db">${c.title}</div>${socials}</div><button onclick="document.getElementById('dpanel').innerHTML='';selCand=null;render();" style="background:none;border:none;cursor:pointer;font-size:18px;color:var(--ink3)">✕</button></div>${bioBlock}<div class="dtabs"><button class="dtab active" onclick="showDT('news',this,${id})">Fréttir</button></div><div id="dc-${id}"><div class="lmsg">Sæki fréttir um ${c.name}…</div></div></div>`;
   // Sækja fréttir sjálfvirkt (úr RSS-cache) — engin smellur þarf
   setTimeout(function(){
     var el=document.getElementById('dc-'+id);
@@ -1129,21 +1140,14 @@ function showDT(tab,btn,id){
   const c=CANDS.find(x=>x.id===id),dc=document.getElementById(`dc-${id}`);
   if(tab==='news'){dc.innerHTML=`<div class="lmsg">Sæki fréttir um ${c.name}...</div>`;fetchCandNews(c,dc);}
   else{
-    if(!getApiKey()){
-      dc.innerHTML=`<div style="padding:16px;background:#FFF8E1;border:0.5px solid #E8C178;border-radius:10px;font-size:13px;line-height:1.6;color:var(--ink)">AI-greining krefst Anthropic API-lykils. Lykillinn er geymdur staðbundið í vafranum þínum og fer ekki á neinn netþjón hjá okkur.<br><br><button onclick="promptApiKey()" style="background:var(--gold);color:var(--white);border:none;border-radius:8px;padding:8px 14px;font-size:13px;font-weight:500;cursor:pointer;font-family:inherit">Setja API-lykil</button></div>`;
-      return;
-    }
-    dc.innerHTML=`<div class="lmsg">Greini ${c.name}...</div>`;fetchAI(c,dc);
+    dc.innerHTML='<div class="lmsg">Gervigreindargreining er óvirk. Vefurinn er safn eftir kosningar 2026.</div>';
   }
 }
 // API-lykill geymdur í localStorage. Opnar alla AI-eiginleika.
 function getApiKey(){ try { return localStorage.getItem('kosn_anthropic_key') || ''; } catch(e){ return ''; } }
 function setApiKey(k){ try { if(k) localStorage.setItem('kosn_anthropic_key', k); else localStorage.removeItem('kosn_anthropic_key'); } catch(e){} updateApiChip(); }
 function promptApiKey(){
-  var cur = getApiKey();
-  var k = window.prompt('Anthropic API-lykill (sk-ant-...) — geymdur staðbundið í þessum vafra. Skildu eftir tómt til að fjarlægja.', cur);
-  if(k===null) return;
-  setApiKey(k.trim());
+  // Safn: gestir geta ekki sett inn lykil né kallað á API.
 }
 function updateApiChip(){
   var el = document.getElementById('api-status-chip');
@@ -1154,19 +1158,9 @@ function updateApiChip(){
   el.style.color = has ? '#2E7D32' : '#854F0B';
 }
 
-async function aiCall(prompt,tools=false){
-  var key = getApiKey();
-  if(!key) throw new Error('Enginn API-lykill. Smelltu á „AI" í haus til að setja hann inn.');
-  const body={model:'claude-sonnet-4-5-20250929',max_tokens:1500,messages:[{role:'user',content:prompt}]};
-  if(tools)body.tools=[{type:'web_search_20250305',name:'web_search'}];
-  const r=await fetch('https://api.anthropic.com/v1/messages',{
-    method:'POST',
-    headers:{'Content-Type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
-    body:JSON.stringify(body)
-  });
-  const d=await r.json();
-  if(d.error)throw new Error(d.error.message);
-  return d.content.filter(b=>b.type==='text').map(b=>b.text).join('');
+async function aiCall(){
+  // Safn eftir kosningar 2026: engin köll á Anthropic, hvorki með lykli gests né öðrum hætti.
+  throw new Error('Gervigreindarköll eru óvirk. Vefurinn er safn eftir kosningar 2026.');
 }
 function parseJSON(t){try{return JSON.parse(t.replace(/```json|```/g,'').trim());}catch(e){return null;}}
 // Finnur fréttir um einn frambjóðanda í RSS-minninu (sem þegar er sótt
@@ -1220,7 +1214,6 @@ async function fetchCandNews(c, el){
     try { window.frettirAllCache = await getCachedNews(10); } catch(e){}
   }
   var localHits = window.frettirAllCache ? searchCandNewsLocal(c) : null;
-  var aiButton = '<button class="sp-nav-btn" style="margin-top:.75rem;font-size:11px" onclick="fetchCandNewsAI(CANDS.find(function(x){return x.id===' + c.id + ';}), document.getElementById(\'dc-' + c.id + '\'))">🔍 Leita ítarlegar með Claude AI</button>';
   if(localHits && localHits.length){
     el.innerHTML = '<div style="font-size:11px;color:var(--ink3);margin-bottom:8px">'
       +localHits.length+' fréttir um '+c.name+' úr RSS-minninu (síðustu 6 mánuði)</div>'
@@ -1232,11 +1225,9 @@ async function fetchCandNews(c, el){
             +(n.description?'<div style="font-size:11px;color:var(--ink2);margin-top:2px;line-height:1.5">'+n.description.slice(0, 160)+(n.description.length>160?'…':'')+'</div>':'')
             +'<div class="nd">'+(d?formatDate(d):'—')+'</div>'
           +'</div></div>';
-        }).join('')
-      + aiButton;
+        }).join('');
   } else {
-    el.innerHTML = '<div class="lmsg" style="color:var(--ink3)">Engar nýlegar fréttir um '+c.name+' í RSS-minninu (sótt úr RÚV, Vísi, Mbl, DV, Heimildinni og Viljanum).</div>'
-      + aiButton;
+    el.innerHTML = '<div class="lmsg" style="color:var(--ink3)">Engar nýlegar fréttir um '+c.name+' í RSS-minninu (sótt úr RÚV, Vísi, Mbl, DV, Heimildinni og Viljanum).</div>';
   }
 }
 
@@ -1607,11 +1598,11 @@ function renderPollsHeader(latest, hasBaldur){
   if(pageTitle) pageTitle.textContent = 'Kosningakannanir — '+m.name+' 2026';
   if(pageSub){
     if(hasBaldur){
-      pageSub.innerHTML = polls.length+' staðfestar kannanir (sept 2025–apríl 2026). Heimildir: kosningaspa.is · Gallup · Maskína. Sæti reiknuð með D\'Hondt-aðferð.';
+      pageSub.innerHTML = polls.length+' staðfestar kannanir fyrir kjördag (sept 2025 til maí 2026). Heimildir: kosningaspa.is, Gallup, Maskína. Sæti reiknuð með D\'Hondt-aðferð. Úrslitin eru á forsíðu.';
     } else if(polls.length){
-      pageSub.innerHTML = polls.length+' staðfest könnun fyrir '+m.name+' 2026. Smelltu á „Uppfæra með AI" til að sækja nýrri kannanir.';
+      pageSub.innerHTML = polls.length+' staðfest könnun fyrir '+m.name+' 2026, tekin fyrir kjördag. Úrslit kosninganna, þar sem þau eru í safninu, eru á forsíðu.';
     } else {
-      pageSub.innerHTML = 'Engar staðfestar kannanir fyrir '+m.name+' 2026 enn sem komið er. Smelltu á „Uppfæra með AI" neðar á síðunni til að leita að nýjustu tölum.';
+      pageSub.innerHTML = 'Engar staðfestar kannanir fyrir '+m.name+' 2026 eru í safninu.';
     }
   }
   if(cardTitle) cardTitle.textContent = hasBaldur ? ('Baldur Héðinsson-módel · '+(latest.date||'')) : ('Nýjasta könnun · '+(latest.source||''));
@@ -1624,9 +1615,9 @@ function renderPollsHeader(latest, hasBaldur){
   }
   if(methodBox){
     if(hasBaldur){
-      methodBox.textContent = 'Aðferð: Vegið meðaltal tveggja nýjustu kannana (Gallup 40%, Maskína 60%). Sæti reiknuð með D\'Hondt-aðferð á '+m.councilSize+' sæta '+(m.councilName||'').toLowerCase()+'. Uppfærist sjálfvirkt þegar nýjar kannanir eru sóttar með AI.';
+      methodBox.textContent = 'Aðferð: Vegið meðaltal tveggja kannana fyrir kjördag (Gallup 40%, Maskína 60%). Sæti reiknuð með D\'Hondt-aðferð á '+m.councilSize+' sæta '+(m.councilName||'').toLowerCase()+'. Þetta eru kannanir, ekki úrslit.';
     } else {
-      methodBox.textContent = 'Baldur-módel (kosningaspa.is) er aðeins með spá fyrir Reykjavík. Fyrir '+m.name+' birtum við einstakar staðfestar kannanir — smelltu á „Uppfæra með AI" til að sækja nýjustu.';
+      methodBox.textContent = 'Baldur-módel (kosningaspa.is) er aðeins með spá fyrir Reykjavík. Fyrir '+m.name+' birtum við staðfestar kannanir sem eru í safninu.';
     }
   }
   // Baldur summary line under model bars
@@ -1646,7 +1637,7 @@ function renderNoPolls(){
   var pageTitle = document.getElementById('polls-page-title');
   var pageSub = document.getElementById('polls-page-sub');
   if(pageTitle) pageTitle.textContent = 'Kosningakannanir — '+m.name+' 2026';
-  if(pageSub) pageSub.textContent = 'Engar staðfestar kannanir fyrir '+m.name+' 2026 enn sem komið er. Smelltu á „Uppfæra með AI" neðar á síðunni til að leita að nýjustu tölum.';
+  if(pageSub) pageSub.textContent = 'Engar staðfestar kannanir fyrir '+m.name+' 2026 eru í safninu.';
   // Fela Baldur/spá/line-chart/tafla blokk — ekki merkingarbær án gagna.
   ['polls-model-card','polls-trend-card','polls-table-card','poll-cards'].forEach(function(id){
     var el = document.getElementById(id);
@@ -1830,8 +1821,8 @@ function showPage(id, btn){
   try { history.replaceState(null,'','#/'+CURRENT_MUNI+'/'+id); } catch(e){}
   // Dínamísk page-title svo browser-tab/history sýni rétt
   var muniName = getMuni().name;
-  if(id==='forsida'){
-    document.title = 'Kosningavaktin — '+muniName+' 16. maí 2026';
+    if(id==='forsida'){
+    document.title = 'Kosningavaktin, '+muniName+' 2026, lokið';
   } else if(page){
     document.title = page.label + ' · '+muniName+' · Kosningavaktin';
   }
@@ -1937,7 +1928,7 @@ function _muniPreviewHtml(muniId){
   var m = MUNI_META[muniId];
   var p = MUNI_PREVIEW[muniId];
   if(!p){
-    return '<div style="font-size:14px;color:var(--ink2);line-height:1.6;">Kosningavaktin er í smíðum fyrir '+m.name+'. Framboð, frambjóðendur, stefnumál og fjármál bætast við á næstu dögum.</div>';
+    return '<div style="font-size:14px;color:var(--ink2);line-height:1.6;">Engin ítarleg gögn eru í safninu fyrir '+m.name+'. Engar tölur eru áætlaðar.</div>';
   }
   var html = '<div style="text-align:left;max-width:680px;margin:0 auto;">';
   // Bæjarstjóri
@@ -1994,8 +1985,9 @@ function showComingSoon(muniId){
   var msg = '<div style="max-width:740px;margin:2rem auto;padding:2rem;background:#FFF8E1;border:0.5px solid #854F0B40;border-radius:12px;">'
     +'<div style="text-align:center;margin-bottom:1.25rem;">'
     +  '<div style="font-family:\'Playfair Display\',serif;font-size:28px;color:#854F0B;margin-bottom:6px;">'+m.councilName+'arkosningar '+m.shortName+' 2026</div>'
-    +  '<div style="font-size:13px;color:var(--ink2);">'+(hasPreview?'Forskoðun — ítarleg síða í vinnslu':'Síða í smíðum')+' · '+m.councilSize+' fulltrúar · '+m.ibuar.toLocaleString('is-IS').replace(/,/g,'.')+' íbúar</div>'
+    +  '<div style="font-size:13px;color:var(--ink2);">'+(hasPreview?'Forskoðun, síðan var ekki fullunnin':'Takmarkað safn')+' · '+m.councilSize+' fulltrúar · '+m.ibuar.toLocaleString('is-IS').replace(/,/g,'.')+' íbúar</div>'
     +'</div>'
+    + '<div style="font-size:13px;color:var(--ink);line-height:1.55;margin-bottom:1rem;text-align:center;">Kosningar 2026, lokið. Þessi síða var ekki fullunnin og er birt óbreytt. Engar úrslitatölur eru áætlaðar.</div>'
     + _muniPreviewHtml(muniId)
     +'<div style="text-align:center;margin-top:1.5rem;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">'
     +'  <button onclick="location.hash=\'#/rvk/forsida\'" style="padding:8px 14px;background:var(--ink);color:#fff;border:0;border-radius:6px;cursor:pointer;font-family:inherit;">Tilbaka í Reykjavík</button>'
@@ -2013,7 +2005,7 @@ function showComingSoon(muniId){
   coming.innerHTML = msg;
   document.querySelectorAll('.page').forEach(function(p){p.classList.remove('vis');});
   coming.classList.add('vis');
-  document.title = m.name+' · Kosningavaktin'+(hasPreview?'':' (í smíðum)');
+  document.title = m.name+' · Kosningavaktin'+(hasPreview?'':' (takmarkað safn)');
 }
 
 // Stuðningur við hash-ruting við hleðslu (t.d. #/rvk/flokkar eða gamalt #/flokkar)
@@ -2073,7 +2065,7 @@ function rerenderAllForMuni(){
   var elTitle = document.getElementById('forsida-title');
   if(elTitle) elTitle.innerHTML = kosnHeiti+'<br>'+m.name+' <em>2026</em>';
   var elSub = document.getElementById('forsida-subtitle');
-  if(elSub) elSub.textContent = 'Allt um framboðin, stefnumálin, kannanirnar og fjármál '+(m.nameEf||m.name)+' — á einum stað, byggt á opnum gögnum.';
+  if(elSub) elSub.textContent = 'Safn um framboðin, stefnumálin, kannanirnar og fjármál '+(m.nameEf||m.name)+'. Kosningarnar fóru fram 16. maí 2026.';
   var elBadge = document.getElementById('forsida-badge-framb');
   if(elBadge) elBadge.textContent = PARTIES.length+' framboð';
   var sf = document.getElementById('stat-framb'); if(sf) sf.textContent = PARTIES.length;
@@ -2171,7 +2163,7 @@ function rerenderAllForMuni(){
   if(liveEl) liveEl.textContent = m.name;
 
   // Page title
-  document.title = 'Kosningavaktin — '+m.name+' 16. maí 2026';
+  document.title = 'Kosningavaktin, '+m.name+' 2026, lokið';
 
   // Kannanir / stefnupróf / borgarstjórnir — sýnum placeholder ef gögn vantar
   // fyrir núverandi muni. Kannanir eru nú studdar per-muni (POLLS_BY_MUNI);
@@ -2189,11 +2181,11 @@ function rerenderAllForMuni(){
     restorePageSnapshot('page-borgar');
   } else {
     setPagePlaceholder('page-stefnuprof',
-      'Stefnuprófun fyrir '+m.name+' kemur von bráðar',
-      'Spurningar og stefnugreining eru í smíðum fyrir '+m.name+'. Reykjavíkur-útgáfan er fullbúin og má skoða með sveitarfélags-vali í haus.');
+      'Stefnuprófun fyrir '+m.name+' er ekki í safninu',
+      'Spurningar og stefnugreining voru aðeins fullbúnar fyrir Reykjavík. Hana má skoða með sveitarfélagsvali í haus.');
     setPagePlaceholder('page-borgar',
-      m.councilName+'armyndir í '+m.name+' koma von bráðar',
-      'Reiknivél fyrir meirihlutamyndir byggir á könnunum. Þegar kannanir birtast fyrir '+m.name+' verður flipinn virkur.');
+      'Meirihlutareiknivél fyrir '+m.name+' er ekki í safninu',
+      'Reiknivélin var aðeins fullbúin fyrir Reykjavík og byggir þar á könnunum fyrir kjördag, ekki á úrslitum.');
   }
 
   if(!hasStefnumal){
@@ -2213,19 +2205,7 @@ function rerenderAllForMuni(){
   var flokkarT = document.getElementById('flokkar-title');
   if(flokkarT) flokkarT.textContent = 'Stjórnmálaflokkar í '+m.name+' 2026';
 
-  // Fréttir-takkarnir fyrir hvert framboð — byggðir kvikt utan um núverandi PARTIES og oddvita
-  var nf = document.getElementById('news-filters');
-  if(nf){
-    var raad = m.councilName.toLowerCase()+'arkosningar';
-    var all = '<button class="nfbtn active" onclick="loadNews(\'kosningar '+m.name+' 2026\',this)">Allt</button>';
-    var buttons = PARTIES.map(function(p){
-      var oddviti = CANDS.find(function(c){return c.party===p.id && c.num===1;});
-      var oddName = oddviti ? oddviti.name.split(' ').slice(0,2).join(' ') : '';
-      var q = (oddName+' '+p.name+' '+m.name+' 2026').trim();
-      return '<button class="nfbtn" onclick="loadNews(\''+q.replace(/'/g, "&apos;")+'\',this)">'+p.id+' · '+p.name.split(' ')[0]+'</button>';
-    }).join('');
-    nf.innerHTML = all + buttons;
-  }
+  // Fréttasía er RSS (initFrettavakt). Ekki skipta henni út fyrir AI-leit.
   // Uppfæra forsíðu-footer (borgarstjórnarkosningar → bæjarstjórnarkosningar)
   try { updateForsidaFooter(); } catch(e){}
   // Endurteikna frambjóðenda-listann og önnur render-föll
@@ -2239,9 +2219,7 @@ function rerenderAllForMuni(){
   // renderForsidaPollSummary þarf að keyra EFTIR initPolls svo window._POLLS
   // sé til staðar ef notandi skiptir úr non-rvk aftur í rvk.
   try { if(typeof renderForsidaPollSummary === 'function') renderForsidaPollSummary(); } catch(e){}
-  // Countdown „dagar til kjördags" — endurteikna þegar skipt er um muni,
-  // því initial-renderið úr initAll getur hlaupið áður en applyRoute hreinsar
-  // textann (eða ef notandi lendir beint á #/<muni>/forsida).
+  // Safnstilla forsíðu (tilkynning og úrslit) þegar skipt er um sveitarfélag.
   try { if(typeof renderCountdown === 'function') renderCountdown(); } catch(e){}
 }
 
@@ -2275,7 +2253,7 @@ function renderMuniPickerMenu(){
     var m = MUNI_META[id];
     var isCurrent = id === CURRENT_MUNI;
     var isReady = avail.indexOf(id) >= 0;
-    var hint = isReady ? '' : '<span style="font-size:9px;color:#854F0B;margin-left:6px;padding:1px 5px;background:#FFF8E1;border-radius:99px;">í smíðum</span>';
+    var hint = isReady ? '' : '<span style="font-size:9px;color:#854F0B;margin-left:6px;padding:1px 5px;background:#FFF8E1;border-radius:99px;">takmörkuð gögn</span>';
     return '<a href="#/'+id+'/forsida" style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;text-decoration:none;color:var(--ink);font-size:13px;'+(isCurrent?'background:#FAF8F3;font-weight:500;':'')+'border-bottom:0.5px solid var(--bdr);" onmouseover="this.style.background=\'#F5F3EE\'" onmouseout="this.style.background=\''+(isCurrent?'#FAF8F3':'transparent')+'\'">'
       +'<span>'+m.name+hint+'</span>'
       +(isCurrent?'<span style="color:var(--gold);font-size:14px;">✓</span>':'')
@@ -2314,7 +2292,7 @@ function updateForsidaFooter(){
   var raad = m.councilName.toLowerCase();  // borgarstjórn / bæjarstjórn
   var kosn = raad+'arkosningar';           // borgarstjórnarkosningar / bæjarstjórnarkosningar
   var intro = document.getElementById('footer-intro');
-  if(intro) intro.textContent = 'Kosningavaktin er hlutlaus, óháður upplýsingavefur um '+kosn+' '+m.name+' laugardaginn 16. maí 2026.';
+  if(intro) intro.textContent = 'Kosningavaktin er hlutlaus, óháður upplýsingavefur um '+kosn+' '+m.name+' sem fóru fram 16. maí 2026. Vefurinn er nú safn.';
   var heim = document.getElementById('footer-heimildir');
   if(heim){
     var sites = {rvk:'reykjavik.is', kopv:'kopavogur.is', hafn:'hafnarfjordur.is', gard:'gardabaer.is', mos:'mos.is', selt:'seltjarnarnes.is'};
@@ -2932,7 +2910,7 @@ function initPartyCards() {
   if(compEl){
     if(!hasStefnumal){
       var m = getMuni();
-      compEl.innerHTML = '<div style="max-width:560px;margin:2rem auto;padding:1.5rem;background:#FFF8E1;border:0.5px solid #854F0B40;border-radius:12px;text-align:center;"><div style="font-family:\'Playfair Display\',serif;font-size:18px;color:#854F0B;margin-bottom:6px;">Stefnumál '+m.name+' koma von bráðar</div><div style="font-size:12px;color:var(--ink2);line-height:1.6;">Samanburður á stefnumálum flokka í '+m.name+' bætist við í næsta áfanga.</div></div>';
+      compEl.innerHTML = '<div style="max-width:560px;margin:2rem auto;padding:1.5rem;background:#FFF8E1;border:0.5px solid #854F0B40;border-radius:12px;text-align:center;"><div style="font-family:\'Playfair Display\',serif;font-size:18px;color:#854F0B;margin-bottom:6px;">Stefnumál '+m.name+' eru ekki í safninu</div><div style="font-size:12px;color:var(--ink2);line-height:1.6;">Samanburður á stefnumálum var ekki fullunninn fyrir '+m.name+'. Engar afstöður eru áætlaðar hér.</div></div>';
     } else {
       renderComparison('husnaedi');
     }
@@ -3003,7 +2981,6 @@ function showPartyDetail(id) {
         <button class="dtab active" onclick="showPartyTab('stefnu',this,'${id}')">Stefnumál 2026</button>
         <button class="dtab" onclick="showPartyTab('history',this,'${id}')">Saga og bakgrunnur</button>
         <button class="dtab" onclick="showPartyTab('news',this,'${id}')">Nýjustu fréttir</button>
-        <button class="dtab" onclick="showPartyTab('policy',this,'${id}')">AI greining</button>
       </div>
       <div id="ptab-${id}"></div>
     </div>`;
@@ -3020,16 +2997,40 @@ function showPartyTab(tab, btn, id) {
   const el = document.getElementById(`ptab-${id}`);
   if(tab==='stefnu') {
     renderStefnumal(id, p, el);
-  } else if(tab==='policy') {
-    el.innerHTML = `<div class="lmsg">Claude les stefnuskrá ${p.name} með vefleitar...</div>`;
-    fetchPartyPolicy(id, p, info, el);
   } else if(tab==='history') {
-    el.innerHTML = `<div class="lmsg">Claude sækir sögu og bakgrunn ${p.name}...</div>`;
-    fetchPartyHistory(id, p, info, el);
+    el.innerHTML = '<div style="font-size:13px;line-height:1.7;color:var(--ink)">'+(info.history||'Engin samantekt skráð fyrir þennan flokk.')+'</div>';
   } else {
-    el.innerHTML = `<div class="lmsg">Sæki fréttir um ${p.name}...</div>`;
-    fetchPartyNews(id, p, el);
+    el.innerHTML = '<div class="lmsg">Sæki fréttir um '+p.name+' úr RSS...</div>';
+    renderPartyNewsLocal(p, el);
   }
+}
+
+function renderPartyNewsLocal(p, el){
+  var paint = function(items){
+    var name = (p.name||'').toLowerCase();
+    var hits = (items||[]).filter(function(it){
+      var t = ((it.title||'')+' '+(it.description||'')).toLowerCase();
+      return name && t.indexOf(name) >= 0;
+    }).slice(0, 8);
+    if(!hits.length){
+      el.innerHTML = '<div class="lmsg">Engar fréttir um '+p.name+' í RSS-minninu. Fréttavaktin er á sínum flipa.</div>';
+      return;
+    }
+    el.innerHTML = hits.map(function(n){
+      return '<div class="ni"><div class="ndot" style="background:'+(n.sourceColor||'#B8935A')+'"></div><div><div class="ns">'+(n.sourceName||'')+'</div><div class="nt">'+(n.link?'<a href="'+n.link+'" target="_blank" rel="noopener" style="color:var(--ink)">'+n.title+'</a>':n.title)+'</div></div></div>';
+    }).join('');
+  };
+  if(window.frettirAllCache){ paint(window.frettirAllCache); return; }
+  if(typeof getCachedNews !== 'function'){
+    el.innerHTML = '<div class="lmsg">Fréttavaktin er á sínum flipa.</div>';
+    return;
+  }
+  getCachedNews(10).then(function(items){
+    window.frettirAllCache = items;
+    paint(items);
+  }).catch(function(){
+    el.innerHTML = '<div class="lmsg">Tókst ekki að sækja RSS-fréttir.</div>';
+  });
 }
 
 function renderStefnumal(id, p, el) {
@@ -6623,69 +6624,12 @@ function togglePollTrend(id){
   renderPollTrend();
 }
 
-// ===== AI UPPFÆRSLA Á KÖNNUNUM =====
-// Smellur á "Uppfæra með AI" fær Claude með vefleit að finna nýjar kannanir síðan dagsetningu
-// nýjustu könnunar í safninu. Svarið er JSON sem er sameinað við POLLS ef ný mæling finnst.
-async function aiRefreshPolls(){
-  var btn = document.getElementById('poll-refresh-btn');
-  var stat = document.getElementById('poll-refresh-status');
-  if(!getApiKey()){
-    stat.textContent = 'Stilltu API-lykil fyrst (smelltu á „AI óvirkt" uppi).';
-    stat.style.color = '#C62828';
-    return;
-  }
-  btn.disabled = true; btn.textContent = '⏳ Leita...';
-  stat.style.color = 'var(--ink3)';
-  stat.textContent = 'Claude leitar að nýjum könnunum...';
-  try {
-    var latest = window._POLLS[0];
-    var prompt =
-      'Þú ert að uppfæra gagnagrunn kannana fyrir borgarstjórnarkosningar í Reykjavík 16. maí 2026.\n'+
-      'Nýjasta mæling í safninu er dagsett: '+latest.date+' frá '+latest.source+'.\n'+
-      'Notaðu web_search til að finna ALLAR opinberlega birtar kannanir frá ÞEIM DEGI og síðar um fylgi í Reykjavík (Gallup Þjóðarpúls, Maskína Borgarviti, Prósent, Félagsvísindastofnun, Baldur Héðinsson kosningaspá).\n'+
-      'Skilaðu EINUNGIS JSON fylki — engin önnur orð — á þessu formi:\n'+
-      '[{"source":"Gallup / Morgunblaðið","method":"Þjóðarpúls","date":"YYYY-MM-DD eða íslensk dagsetning","n":"svarendafjöldi eða \\"—\\"","tag":"gallup|maskina|baldur|prosent|annad","data":{"D":24.5,"S":22.1,"A":13,"C":11,"M":10.5,"B":4,"P":4,"F":3,"J":3,"R":2,"G":1},"url":"slóð á frétt","note":"stutt samantekt (1 setning)"}]\n'+
-      'ATHUGIÐ: Aðeins raunverulegar kannanir með staðfestum heimildum. Ef engar nýjar finnast, skilaðu tómu fylki [].\n'+
-      'Flokkakóðar: A=Vinstrið (VG+Vor til vinstri), B=Framsókn, C=Viðreisn, D=Sjálfstæðisflokkur, F=Flokkur fólksins, G=Góðan daginn, J=Sósíalistaflokkur, M=Miðflokkur, P=Píratar, R=Okkar borg, S=Samfylkingin.';
-    var txt = await aiCall(prompt, true);
-    var cleaned = txt.replace(/^[^\[]*/, '').replace(/[^\]]*$/, '');
-    var arr;
-    try { arr = JSON.parse(cleaned); } catch(e){ arr = []; }
-    if(!Array.isArray(arr) || !arr.length){
-      stat.textContent = 'Engar nýjar kannanir fundust síðan '+latest.date+'.';
-      btn.disabled = false; btn.textContent = '🔄 Uppfæra með AI (vefleit)';
-      return;
-    }
-    // Reikna sæti og setja fremst á lista
-    var enriched = arr.map(function(p){
-      p.seats = dhondt(p.data||{}, 23);
-      return p;
-    });
-    window._POLLS = enriched.concat(window._POLLS);
-    // Uppfæra samræmingu
-    var top = window._POLLS[0];
-    PARTIES.forEach(function(p){
-      p.pct = Math.round(top.data[p.id]||0);
-      p.seats = top.seats[p.id]||0;
-    });
-    // Endurteikna allt sem notar POLLS
-    try { showPollTable_('all', null, window._POLLS); } catch(e){}
-    try { renderPollCards_(window._POLLS); } catch(e){}
-    try { pollTrendSelected = null; renderPollTrend(); } catch(e){}
-    try { renderForsidaPollSummary(); } catch(e){}
-    // Geymi í localStorage fyrir næstu hleðslu
-    try { localStorage.setItem('kosn_polls_user', JSON.stringify(enriched)); } catch(e){}
-    stat.style.color = '#2E7D32';
-    stat.textContent = '✓ Bætti við '+arr.length+' kannanir.';
-  } catch(e){
-    stat.style.color = '#C62828';
-    stat.textContent = 'Villa: '+e.message;
-  }
-  btn.disabled = false; btn.textContent = '🔄 Uppfæra með AI (vefleit)';
-}
-
+// Safn: engin uppfærsla kannana gegnum API.
+function aiRefreshPolls(){}
 // Hlaða vistuðum kannanavið-bótum úr localStorage við frumstillingu
 function loadStoredPolls(){
+  // Safn: ekki blanda inn könnunum sem gestur vistaði úr AI-leit.
+  return;
   try {
     var stored = JSON.parse(localStorage.getItem('kosn_polls_user')||'[]');
     if(Array.isArray(stored) && stored.length){
@@ -6735,14 +6679,13 @@ function initFinance() {
 // tómt (t.d. fyrir Kópavog þar sem ársreikningar hafa ekki enn verið fluttir inn).
 function renderFinancePlaceholder(){
   var m = getMuni();
-  var raadLower = m.councilName.toLowerCase();
   var msg = '<div style="max-width:560px;margin:2rem auto;padding:2rem;background:#FFF8E1;border:0.5px solid #854F0B40;border-radius:12px;text-align:center;">'
-    +'<div style="font-family:\'Playfair Display\',serif;font-size:22px;color:#854F0B;margin-bottom:8px;">Fjármálagögn '+m.name+' koma von bráðar</div>'
-    +'<div style="font-size:13px;color:var(--ink2);line-height:1.6;">Ársreikningar '+m.name+' 2015–2024 og bráðabirgðatölur 2025 bætast við í næsta áfanga. Fjárhagsáætlun 2026 var samþykkt í '+raadLower+' og inniheldur bæði skattalækkun og hallarekstur — úthugsuð greining fylgir síðar.</div>'
+    +'<div style="font-family:\'Playfair Display\',serif;font-size:22px;color:#854F0B;margin-bottom:8px;">Fjármálagögn '+m.name+' eru ekki í safninu</div>'
+    +'<div style="font-size:13px;color:var(--ink2);line-height:1.6;">Ársreikningar '+m.name+' voru ekki fluttir inn. Engar tölur eru áætlaðar hér.</div>'
     +'</div>';
   // Samanburður milli sveitarfélaga er nú á sér „Samanburður sveitarfélaga"
   // síðu í aðalnav — hér birtum einfalda placeholder á öllum fjármála-flipum.
-  ['fintab-stuttu','fintab-yfirlit','fintab-aaetlun','fintab-stjorn','fintab-sundur','fintab-leidretting','fintab-ai'].forEach(function(id){
+  ['fintab-stuttu','fintab-yfirlit','fintab-aaetlun','fintab-stjorn','fintab-sundur','fintab-leidretting'].forEach(function(id){
     var el = document.getElementById(id);
     if(el) el.innerHTML = msg;
   });
@@ -8335,53 +8278,103 @@ function renderLeidretting() {
   tel.innerHTML=h;
 }
 
-async function loadFinanceAI2() {
-  var el=document.getElementById('finance-ai2');
-  el.innerHTML='<div class="lmsg">Claude greinir fjármál og pólitík 2015–2024...</div>';
-  try {
-    var summary=FINANCE.map(function(d){
-      return d.yr+': A-tekjur '+d.A.tekjur+'ma, A-niðurst '+d.A.nidurstada+'ma, AB-tekjur '+d.AB.tekjur+'ma, AB-niðurst '+d.AB.nidurstada+'ma, '+(d.borgarstjori||d.baejarstjori||'')+' ('+d.meirihluti.join('+')+')';
-    }).join('\n');
-    var _m2 = getMuni();
-    var _m2Gen = CURRENT_MUNI === 'rvk' ? 'Reykjavíkurborgar' : _m2.name;
-    var _m2Council = _m2.councilName.toLowerCase()+'ir';  // borgarstjórnir / bæjarstjórnir
-    var txt=await aiCall('Greindu tengsl pólitíkur og fjármála '+_m2Gen+' 2015–2024 á íslensku. Gögn úr ársreikningum:\n'+summary+'\n\n1) Hvaða '+_m2Council+' skiluðu bestum og verstum fjárhagslegum niðurstöðum og hvers vegna? 2) Hvernig er munurinn á A-hluta og samstæðu (AB) útskýrður? 3) Hvaða einstakir þættir skýra sveiflur í niðurstöðu — verðbólga, stjórnmál eða aðrir þættir? 4) Hvaða málaflokkar eru líklegast að verða í brennidepli í kosningabaráttunni 2026 miðað við þessa þróun? Vertu hlutlæg og nákvæm.',true);
-    el.innerHTML='<div class="aibadge">Claude AI · Greining fjármála og pólitíkur</div><div style="font-size:13px;line-height:1.8">'+txt+'</div>';
-  } catch(e){el.innerHTML='<div class="lmsg">Villa: '+(e.message||'Þarf API lykil.')+'</div>';}
-}
-
-async function askFinance(q) {
-  var el=document.getElementById('finance-qa');
-  el.innerHTML='<div class="lmsg">Claude svarar: "'+q+'"...</div>';
-  try {
-    var summary=FINANCE.map(function(d){return d.yr+': A-niðurst '+d.A.nidurstada+'ma, AB-niðurst '+d.AB.nidurstada+'ma, AB-skuldir '+d.AB.skuldir+'ma';}).join(', ');
-    var _mFin = getMuni();
-    var _mGen = CURRENT_MUNI === 'rvk' ? 'Reykjavíkurborgar' : _mFin.name;
-    var _finYrs = (typeof FINANCE !== 'undefined' && FINANCE && FINANCE.length) ? (FINANCE[0].yr+'-'+FINANCE[FINANCE.length-1].yr) : '';
-    var txt=await aiCall('Þú ert sérfræðingur í fjármálum sveitarfélaga. Svara þessari spurningu á íslensku: '+q+'\n\nGögn '+_mGen+(_finYrs?' '+_finYrs:'')+' (úr opinberum ársreikningum): '+summary,true);
-    el.innerHTML='<div style="font-size:12px;font-weight:500;color:var(--gold);margin-bottom:8px">'+q+'</div><div class="aibadge">Claude AI</div><div style="font-size:13px;line-height:1.8">'+txt+'</div>';
-  } catch(e){el.innerHTML='<div class="lmsg">Villa: '+(e.message||'Þarf API lykil.')+'</div>';}
-}
+function loadFinanceAI2() {}
+function askFinance() {}
 
 
 // ========================================================================
-// ===== FORSÍÐA, COUNTDOWN OG LEIÐSÖGN =====
+// ===== FORSÍÐA, SAFN EFTIR KOSNINGAR 2026 =====
 // ========================================================================
+// Úrslit Reykjavíkur 16. maí 2026. Atkvæði, sæti og hlutfall gildra atkvæða
+// eru úr kosningaskýrslu yfirkjörstjórnar 22. maí 2026. Kjörskrá og kjörsókn
+// eru þær sömu í bréfi yfirkjörstjórnar og í tilkynningu 17. maí 2026.
+// Hlutfall er með einum aukastaf eins og í skýrslunni.
+const ELECTION_RESULTS = {
+  rvk: {
+    registered: 108518,
+    cast: 70996,
+    valid: 69661,
+    blank: 1107,
+    invalid: 228,
+    turnoutLabel: '65,4%',
+    rows: [
+      {id:'D', votes:22930, pct:32.9, seats:9},
+      {id:'S', votes:12737, pct:18.3, seats:5},
+      {id:'M', votes:7912,  pct:11.4, seats:3},
+      {id:'C', votes:7436,  pct:10.7, seats:2},
+      {id:'A', votes:6649,  pct:9.5,  seats:2},
+      {id:'B', votes:4805,  pct:6.9,  seats:1},
+      {id:'J', votes:2858,  pct:4.1,  seats:1},
+      {id:'F', votes:2319,  pct:3.3,  seats:0},
+      {id:'P', votes:1348,  pct:1.9,  seats:0},
+      {id:'G', votes:361,   pct:0.5,  seats:0},
+      {id:'R', votes:306,   pct:0.4,  seats:0}
+    ]
+  }
+};
 
-const KJORDAGUR = new Date('2026-05-16T10:00:00+00:00'); // Kjördagur — laugardagur 16. maí 2026
+function fmtIsInt(n){
+  return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+}
+function fmtIsPct(n){
+  return n.toFixed(1).replace('.', ',')+'%';
+}
 
 function goPage(id){ showPage(id); }
 
 function renderCountdown(){
-  var el = document.getElementById('countdown-days');
+  renderArchiveNotice();
+  renderForsidaResults();
+}
+
+function renderArchiveNotice(){
+  var meta = document.getElementById('archive-meta');
+  if(!meta) return;
+  var res = ELECTION_RESULTS[CURRENT_MUNI];
+  if(res){
+    meta.textContent = 'Kjörsókn '+res.turnoutLabel+' · '+fmtIsInt(res.cast)+' atkvæði';
+  } else {
+    meta.textContent = 'Úrslit þessa sveitarfélags eru ekki í safninu';
+  }
+}
+
+function renderForsidaResults(){
+  var el = document.getElementById('forsida-results');
   if(!el) return;
-  // Reikna heila daga eftir miðnætti — t.d. 22. apríl → 16. maí = 24 dagar
-  var now = new Date();
-  var todayMid = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  var kjorMid = new Date(KJORDAGUR.getFullYear(), KJORDAGUR.getMonth(), KJORDAGUR.getDate());
-  var diffMs = kjorMid - todayMid;
-  var days = Math.max(0, Math.round(diffMs / (1000*60*60*24)));
-  el.textContent = days;
+  var m = getMuni();
+  var res = ELECTION_RESULTS[CURRENT_MUNI];
+  if(!res){
+    el.innerHTML = '<div class="card-eyebrow">Úrslit</div>'
+      +'<div class="card-title" style="margin-bottom:.6rem">Úrslit ekki sett inn</div>'
+      +'<div class="urslit-placeholder"><strong>Staðfest úrslit vantar.</strong> Engar atkvæðatölur eða sæti hafa verið staðfest fyrir '+m.name+' í þessu safni, og engar tölur eru áætlaðar hér. Reykjavík er með úrslit yfirkjörstjórnar.</div>';
+    return;
+  }
+  var maxPct = Math.max.apply(null, res.rows.map(function(r){return r.pct;}));
+  var seatChips = res.rows.filter(function(r){return r.seats>0;}).map(function(r){
+    var p = gP(r.id);
+    return '<span class="urslit-seat" style="background:'+p.color+'14;color:'+p.color+'">'+renderPartyBadge(p, 18)+'<span>'+r.id+' '+r.seats+'</span></span>';
+  }).join('');
+  var rows = res.rows.map(function(r){
+    var p = gP(r.id);
+    var w = maxPct>0 ? Math.round(r.pct/maxPct*100) : 0;
+    return '<div class="urslit-row">'
+      +'<span class="urslit-letter" style="color:'+p.color+'">'+r.id+'</span>'
+      +'<span class="urslit-name">'+p.name+'</span>'
+      +'<span class="urslit-bar"><span style="width:'+w+'%;background:'+p.color+'"></span></span>'
+      +'<span class="urslit-pct">'+fmtIsPct(r.pct)+'</span>'
+      +'<span class="urslit-votes">'+fmtIsInt(r.votes)+' atkv.</span>'
+      +'<span class="urslit-seats-n" style="color:'+p.color+';font-weight:600">'+r.seats+'</span>'
+      +'</div>';
+  }).join('');
+  el.innerHTML = '<div class="card-eyebrow">Úrslit · '+m.name+'</div>'
+    +'<div class="card-title">Borgarstjórnarkosningar 16. maí 2026</div>'
+    +'<div class="urslit-meta">Kjörsókn '+res.turnoutLabel+'. Greidd atkvæði '+fmtIsInt(res.cast)+' af '+fmtIsInt(res.registered)+' á kjörskrá. Gild atkvæði '+fmtIsInt(res.valid)+', auðir seðlar '+fmtIsInt(res.blank)+', ógildir '+fmtIsInt(res.invalid)+'. 23 sæti, 12 þurfti til meirihluta. Ekkert framboð fékk meirihluta eitt og sér.</div>'
+    +'<div class="urslit-seats">'+seatChips+'</div>'
+    +rows
+    +'<div class="urslit-source">Heimild: Yfirkjörstjórn Reykjavíkur, kosningaskýrsla 22. maí 2026'
+    +' (<a href="https://reykjavik.is/sites/default/files/2026-06/urslit_borgarstjornarkosninga_16_mai_2026_-_loka.pdf" target="_blank" rel="noopener">PDF</a>)'
+    +' og <a href="https://reykjavik.is/frettir/2026/urslit-borgarstjornarkosninga-upplysingar-um-utstrikanir-og-breytingar-rod-frambjodenda" target="_blank" rel="noopener">tilkynning 17. maí 2026</a>.'
+    +' Hlutfall er af gildum atkvæðum, með einum aukastaf eins og í skýrslunni. Námundun leggst ekki nákvæmlega í 100.</div>';
 }
 
 function renderForsidaPollSummary(){
@@ -8396,7 +8389,7 @@ function renderForsidaPollSummary(){
     var raw = (typeof POLLS_BY_MUNI !== 'undefined' && POLLS_BY_MUNI[CURRENT_MUNI]) || [];
     if(!raw.length){
       if(titleEl) titleEl.textContent = 'Engin könnun enn';
-      el.innerHTML = '<div style="font-size:12px;color:var(--ink3);line-height:1.7;padding:.5rem 0">Engar kannanir hafa verið birtar fyrir '+m.name+' 2026 enn sem komið er. Smelltu á „Allar kannanir →" til að sjá úrslit 2022 og sækja nýjustu tölur sjálfvirkt.</div>';
+      el.innerHTML = '<div style="font-size:12px;color:var(--ink3);line-height:1.7;padding:.5rem 0">Engar kannanir fyrir '+m.name+' 2026 eru í safninu. Úrslit 2022, þar sem þau eru skráð, eru á kannanasíðunni.</div>';
       return;
     }
     latest = raw[0];
@@ -8713,7 +8706,6 @@ function initAll(){
   initFinance();
   // Forsíða
   renderCountdown();
-  setInterval(renderCountdown, 60*60*1000); // uppfæra einu sinni á klst
   renderForsidaPollSummary();
   renderForsidaNews();
   // Fréttavakt-flipinn
@@ -9323,7 +9315,7 @@ function hmRender(){
     <div style="margin-bottom:2rem;">
       <div style="font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);margin-bottom:.5rem">Kosningavaktin · hlutlaus upplýsingavefur</div>
       <h2 style="font-family:'Playfair Display',serif;font-size:32px;line-height:1.2;margin-bottom:.5rem;">Um vefinn</h2>
-      <p style="font-size:15px;color:var(--ink2);line-height:1.65;">Kosningavaktin er óháður upplýsingavefur um sveitarstjórnarkosningarnar 16. maí 2026. Markmið hans er að hjálpa kjósendum að bera saman framboðin, skilja stefnumálin, fylgjast með könnunum og fréttum — á einum stað, byggt á opnum heimildum.</p>
+      <p style="font-size:15px;color:var(--ink2);line-height:1.65;">Kosningavaktin er óháður upplýsingavefur um sveitarstjórnarkosningarnar 16. maí 2026. Kosningunum er lokið og vefurinn er nú safn yfir framboð, stefnumál, kannanir og fjármál, byggt á opnum heimildum.</p>
     </div>
 
     <div class="card card-lg" style="margin-bottom:1rem;background:linear-gradient(135deg,var(--gold-l),var(--bg));border-color:var(--gold)">
@@ -9360,7 +9352,7 @@ function hmRender(){
     <div class="card card-lg" style="margin-bottom:1rem;">
       <div class="card-title">Aðferðafræði</div>
       <div style="display:flex;flex-direction:column;gap:.9rem;">
-        <div><div style="font-size:13px;font-weight:500;color:var(--ink);margin-bottom:3px">Sætaspá (D'Hondt)</div><div style="font-size:12px;color:var(--ink2);line-height:1.6">Sætatölur eru reiknaðar sjálfvirkt með D'Hondt-aðferð (23 sæti í Reykjavík) úr fylgisprósentum hverrar könnunar. Engir þröskuldar í sveitarstjórnarkosningum. Ekki forgeymd — uppfærist sjálfkrafa þegar tölur breytast.</div></div>
+        <div><div style="font-size:13px;font-weight:500;color:var(--ink);margin-bottom:3px">Sætaspá (D'Hondt)</div><div style="font-size:12px;color:var(--ink2);line-height:1.6">Sætatölur kannana eru reiknaðar með D'Hondt-aðferð (23 sæti í Reykjavík) úr fylgisprósentum hverrar könnunar. Engir þröskuldar í sveitarstjórnarkosningum. Tölurnar í safninu eru kannanir fyrir kjördag. Úrslitin eru á forsíðu.</div></div>
         <div><div style="font-size:13px;font-weight:500;color:var(--ink);margin-bottom:3px">Kosningaspá Baldurs</div><div style="font-size:12px;color:var(--ink2);line-height:1.6">Vegið meðaltal tveggja nýjustu kannana (Gallup 40%, Maskína 60%). Líkja má við kosningaspa.is Baldurs Héðinssonar.</div></div>
         <div><div style="font-size:13px;font-weight:500;color:var(--ink);margin-bottom:3px">Stefnuprófun (Wahl-O-Mat-aðferð)</div><div style="font-size:12px;color:var(--ink2);line-height:1.6">Hver spurning ber 2 stig fyrir fullkomna samsvörun, 1 stig fyrir hlutlausa hlið, 0 stig fyrir andstöðu. Spurningar merktar „mikilvægar" tvöfalda vægi. Endanleg prósenta = fengin stig / hámark mögulegra stiga.</div></div>
       </div>
@@ -9470,7 +9462,6 @@ function hmRender(){
       <button class="vtab" onclick="setFinTab('stjorn',this)">Borgarstjórnir</button>
       <button class="vtab" onclick="setFinTab('sundur',this)">Sundurliðun</button>
       <button class="vtab" onclick="setFinTab('leidretting',this)">Leiðréttar tölur</button>
-      <button class="vtab" onclick="setFinTab('ai',this)">AI greining</button>
     </div>
 
     <!-- Í STUTTU MÁLI (sjálfgefið) -->
@@ -9530,35 +9521,6 @@ function hmRender(){
         <table style="width:100%;font-size:12px;border-collapse:collapse;" id="fin-leidr-table"></table>
       </div>
       <div style="font-size:11px;color:var(--ink3);line-height:1.6">Leiðréttar tölur eru mat höfundar byggt á opinberum ársreikningum. Ekki opinbert bókhald.</div>
-    </div>
-
-    <!-- AI GREINING -->
-    <div id="fintab-ai" class="fintab">
-      <div class="card" style="margin-bottom:1rem;">
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:.9rem;flex-wrap:wrap;gap:8px;">
-          <div>
-            <div style="font-family:'Playfair Display',serif;font-size:16px;margin-bottom:3px;">AI greining — Fjármál og pólitík</div>
-            <div style="font-size:12px;color:var(--ink2)">Claude greinir tengsl stjórnmála og fjármála 2015–2024</div>
-          </div>
-          <button class="ai-btn" onclick="loadFinanceAI2()">Greina með Claude AI ↗</button>
-        </div>
-        <div id="finance-ai2"><div class="lmsg" style="color:var(--ink3)">Smelltu til að fá greiningu.</div></div>
-      </div>
-      <div class="card">
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:.9rem;flex-wrap:wrap;gap:8px;">
-          <div>
-            <div style="font-family:'Playfair Display',serif;font-size:16px;margin-bottom:3px;">Spurt og svarað um fjármálin</div>
-            <div style="font-size:12px;color:var(--ink2)">Spurðu Claude um ársreikninginn</div>
-          </div>
-        </div>
-        <div id="finance-qa-buttons" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:.75rem;">
-          <button class="ai-btn" onclick="askFinance('Af hverju var halli á rekstri 2022?')">Hvernig er 2022 halli skýrður?</button>
-          <button class="ai-btn" onclick="askFinance('Hvernig þróuðust skuldir borgarinnar og hverju má það rekja til?')">Skuldir — ástæður?</button>
-          <button class="ai-btn" onclick="askFinance('Hvað er vanfjármögnun fatlaðs fólks og hve mikil áhrif hefur hún?')">Fatlað fólk — vanfjármögnun?</button>
-          <button class="ai-btn" onclick="askFinance('Hvernig ber rekstur Reykjavíkurborgar saman við önnur stór sveitarfélög?')">Samanburður við önnur sveitarfélög?</button>
-        </div>
-        <div id="finance-qa"><div class="lmsg" style="color:var(--ink3)">Smelltu á spurningu til að fá svar.</div></div>
-      </div>
     </div>
   </div>
 </div>

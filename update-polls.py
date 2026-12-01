@@ -204,6 +204,12 @@ def format_poll_js(p: dict) -> str:
 
 
 def main():
+    print(
+        "SAFN: Kosningunum 16. maí 2026 er lokið. "
+        "update-polls.py kallar ekki á API og breytir ekki index.html.",
+        file=sys.stderr,
+    )
+    return
     api_key = load_api_key()
     if not HTML_PATH.exists():
         print(f"VILLA: {HTML_PATH} ekki til", file=sys.stderr)
