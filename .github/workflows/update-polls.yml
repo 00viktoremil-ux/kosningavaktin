@@ -1,10 +1,9 @@
-name: Uppfæra kannanir daglega
+name: Uppfæra kannanir (óvirkt, safn)
 
+# Kosningunum 16. maí 2026 er lokið. Vefurinn er safn og á ekki að kalla á
+# Claude né skrifa yfir index.html. Workflowið er skilið eftir svo sagan
+# sé sýnileg, en það keyrir ekki.
 on:
-  # Keyrir á hverjum morgni kl. 09:00 íslenskum tíma (09:00 UTC yfir sumartíma)
-  schedule:
-    - cron: '0 9 * * *'
-  # Leyfir handvirka keyrslu frá Actions-flipanum
   workflow_dispatch:
 
 permissions:
@@ -12,6 +11,7 @@ permissions:
 
 jobs:
   update:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
